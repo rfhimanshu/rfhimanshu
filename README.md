@@ -1,4 +1,4 @@
-# Hi, I'm Himanshu
+# Hi, I'm Himanshu Guha
 
 Building **agentic AI**, **full-stack verification systems**, and **practical real-world web & desktop tools**.
 
